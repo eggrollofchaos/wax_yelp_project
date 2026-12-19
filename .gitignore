@@ -130,3 +130,5 @@ dmypy.json
 
 # Security keys
 code/keys.py
+code/keys_old.py
+code/*keys*.py
